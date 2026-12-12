@@ -44,9 +44,9 @@ Specializing in: Cloud Computing · Software Development · DevOps · Machine Le
 
 <div align="center">
 
-![Python](https://skillicons.dev/icons?i=python&theme=dark)![Java](https://skillicons.dev/icons?i=java&theme=dark)![JavaScript](https://skillicons.dev/icons?i=javascript&theme=dark)![HTML](https://skillicons.dev/icons?i=html&theme=dark)![CSS](https://skillicons.dev/icons?i=css&theme=dark)![SQL](https://skillicons.dev/icons?i=sql&theme=dark)![Postgres](https://skillicons.dev/icons?i=postgres&theme=dark)![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)![R](https://skillicons.dev/icons?i=r&theme=dark)
+![Python](https://skillicons.dev/icons?i=python&theme=dark)![Java](https://skillicons.dev/icons?i=java&theme=dark)![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark)![Spring](https://skillicons.dev/icons?i=spring&theme=dark)![HTML](https://skillicons.dev/icons?i=html&theme=dark)![CSS](https://skillicons.dev/icons?i=css&theme=dark)![JavaScript](https://skillicons.dev/icons?i=javascript&theme=dark)![TypeScript](https://skillicons.dev/icons?i=typescript&theme=dark)![Bootstrap](https://skillicons.dev/icons?i=bootstrap&theme=dark)![Postgres](https://skillicons.dev/icons?i=postgres&theme=dark)![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)![MongoDB](https://skillicons.dev/icons?i=mongodb&theme=dark)
 
-![Pandas](https://skillicons.dev/icons?i=pandas&theme=dark)![NumPy](https://skillicons.dev/icons?i=numpy&theme=dark)![AWS](https://skillicons.dev/icons?i=aws&theme=dark)![Git](https://skillicons.dev/icons?i=git&theme=dark)![GitHub](https://skillicons.dev/icons?i=github&theme=dark)![Googlecolab](https://skillicons.dev/icons?i=googlecolab&theme=dark)
+![R](https://skillicons.dev/icons?i=r&theme=dark)![Postman](https://skillicons.dev/icons?i=postman&theme=dark)![Figma](https://skillicons.dev/icons?i=figma&theme=dark)![AWS](https://skillicons.dev/icons?i=aws&theme=dark)![Docker](https://skillicons.dev/icons?i=docker&theme=dark)![Kubernetes](https://skillicons.dev/icons?i=kubernetes&theme=dark)![Terraform](https://skillicons.dev/icons?i=terraform&theme=dark)![Linux](https://skillicons.dev/icons?i=linux&theme=dark)![Bash](https://skillicons.dev/icons?i=bash&theme=dark)![Git](https://skillicons.dev/icons?i=git&theme=dark)![GitHub](https://skillicons.dev/icons?i=github&theme=dark)
 
 </div>
 

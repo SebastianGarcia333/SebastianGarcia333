@@ -9,8 +9,8 @@
 </a>
 
 
-<a href="https://github.com/SebastianGarcia333">
-  <img src="https://img.shields.io/badge/Follow-00BFFF?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub" />
+<a href="https://sebastiangarcia333.github.io/Portafolio/">
+  <img src="https://img.shields.io/badge/Portafolio-00BFFF?style=for-the-badge&logo=githubpages&logoColor=000000" alt="Portafolio" />
 </a>
 
 <br/>
